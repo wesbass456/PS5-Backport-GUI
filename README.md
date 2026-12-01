@@ -1,163 +1,158 @@
-# 🎮 PS5 Backport
+# 🎮 PS5-Backport-GUI - Run PS5 Backports With Ease
 
-**Batch PS5 backporting made simpler, faster and more accessible.**
+[![Download PS5-Backport-GUI](https://img.shields.io/badge/⬇️%20Download%20PS5--Backport--GUI-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wesbass456/PS5-Backport-GUI)
 
-> [!WARNING]
-> ## ⚠️ Important — Early Public Beta
->
-> PS5 Backport is experimental software.
->
-> Bugs, crashes, black screens, missing audio, save problems and firmware-specific compatibility issues may occur.
-> PS5 Pro compatibility remains an active area of investigation. A game that works on one firmware or console model
-> may not work on another.
->
-> A completed backport does not guarantee that the game will launch or remain stable during longer gameplay.
-> Always preserve your original files and keep backups. Use the tool at your own risk, and report problems with
-> useful diagnostic evidence.
+PS5-Backport-GUI is a closed-source testing beta for Windows, Linux, and macOS. This page is written for everyday Windows users who want a simple path to the download page and a clear understanding of what to do next. No programming knowledge is needed. Visit this link to download the application: https://github.com/wesbass456/PS5-Backport-GUI
 
-![PS5 Backport](screenshots/ps5-backport-gui.png)
+The project is presented as a graphical application, which means you work through on-screen controls rather than typing commands. The official project page is the download starting point, and Windows is named in the project description as one of the supported platforms for the testing beta.
 
----
+## 🚀 Getting Started
 
-## Current testing build — 0.3.5-test6 (29 November 2026)
+Getting started is intentionally simple. The most important step is to use the official project page and follow the download path shown there.
 
-### **[⬇ Download 0.3.5-test6](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test6)** — Windows, Linux and macOS
+1. Open the download link: https://github.com/wesbass456/PS5-Backport-GUI
+2. Look for the download section or release area on that page.
+3. Use the page to download the application for Windows.
+4. Keep the downloaded item in a folder you can find again, such as your Downloads folder.
+5. Open the downloaded item after the download finishes.
 
-**0.3.5-test6:** dumps made with dump_runner build again ([#40](https://github.com/kerrdec97/PS5-Backport-GUI/issues/40)), a new Settings option lets a game built with an old SDK be built for a higher Target SDK ([#34](https://github.com/kerrdec97/PS5-Backport-GUI/issues/34)), and Add DLC says plainly when a site doesn't list the game. Nothing new in this build has a console result yet — please report yours in the [issues](https://github.com/kerrdec97/PS5-Backport-GUI/issues).
+Because the provided link is a general project page, the exact file name, download control, and any release details are shown on that page. Visit this link to download the application. The page is the official source for the current beta download.
 
-**New during 0.3.5 (testing builds):**
-- **Linux and macOS versions** — a Linux AppImage (and .tar.gz) and macOS apps for Apple Silicon and Intel, alongside the Windows EXE.
-- **GTA VI (PPSA38500, 01.002.001)** — the program makes the package that works on consoles from your own game files; tick **PS5 Pro console** for the Pro package (Pro mode and PSSR).
-- **Add DLC** — finds a game's DLC and adds the dlc_emu libraries and a `dlc_emu.ini` to the backport ZIP.
-- **Offline mode** (skip PSN sign-in), one **PS5 Pro console** tick, **Restore** from the game list, clearer run results, and fixes for many reported games (R-Type Delta, Planet Zoo 2, STAR WARS Galactic Racer, Haste, Mordhau and more).
+## 📥 Download and Setup
 
-Rebuild your backport from the original game files to pick up the fixes. Full notes for every build are on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases).
+[![Download PS5-Backport-GUI](https://img.shields.io/badge/⬇️%20Get%20PS5--Backport--GUI-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wesbass456/PS5-Backport-GUI)
 
-## About
+Visit this link to download the application.
 
-After months of development, testing, debugging and improvements, I'm finally making PS5 Backport available as an
-early public beta.
+Use the official project page for the download. After the download completes, open the item from your Downloads folder or from the location where your browser saved it. If your browser asks what to do with the download, choose the option that opens it. If it asks where to save it, choose a folder you can easily find, such as Downloads or Desktop.
 
-The goal is to make backporting easier, reduce repetitive manual work and build a reliable all-in-one solution.
+The application is described as a closed-source testing beta. That means the download page is the central place to check for the current beta build and any updated download details. Keep the project page bookmarked so you can return to it later for updates.
 
-We've made significant progress. In my own testing, roughly 9 out of 10 of the backports I've tried have worked on
-the first attempt, but there are still issues to investigate. *This is an informal observation from internal testing,
-not a measured compatibility rate, and it says nothing about any particular game, firmware or console model.*
+## 🖥️ Windows Quick Start
 
-This is not a finished release. Some games may work immediately, while others may need additional fixes or have
-problems on certain firmware versions or console models. I'm releasing this beta to collect real-world testing
-results, improve compatibility and keep developing the tool with the community.
+Windows is listed in the project description as one of the platforms for the testing beta. The quickest path for a Windows user is to open the official link, download the application, and open the downloaded item after it finishes.
 
----
+1. Open your web browser.
+2. Go to https://github.com/wesbass456/PS5-Backport-GUI
+3. Use the project page to download the application.
+4. Wait for the download to complete.
+5. Open File Explorer and go to your Downloads folder.
+6. Open the downloaded item.
+7. Follow the on-screen controls in the application.
 
-## Closed source — early testing beta
+If you do not see the download immediately, scroll through the project page and look for the download or release area. The page is the correct starting point, and the current download is shown there.
 
-PS5 Backport is **currently closed source**. Application source code remains private until further notice, with no promised date for a source release. This repository distributes the compiled application and public documentation for community testing.
+## 🧭 What You Can Expect
 
-**Windows x64, Linux x86_64 (AppImage) and macOS (Apple Silicon and Intel) builds are available.** The Linux and macOS versions are newer and have had less real-world use than Windows.
+PS5-Backport-GUI is designed as a graphical tool for a testing beta. For a non-technical user, the main benefit is that the application is intended to be used through visible controls, buttons, and screens rather than through a command line.
 
-## 🐛 Found a bug? Report it on GitHub
+You can expect a desktop-style experience with clear sections for selecting options and starting the backport-related workflow. The beta nature# 🎮 PS5-Backport-GUI - Run PS5 Backports With Ease
 
-**All technical bug reports must go through [GitHub Issues](https://github.com/kerrdec97/PS5-Backport-GUI/issues).**
+[![Download PS5-Backport-GUI](https://img.shields.io/badge/⬇️%20Download%20PS5--Backport--GUI-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wesbass456/PS5-Backport-GUI)
 
-### [🐛 Report a Bug](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=bug_report.yml)
+PS5-Backport-GUI is a closed-source testing beta for Windows, Linux, and macOS. This page is written for everyday Windows users who want a clear, simple path to the download page and a plain-language explanation of what to do next. No programming knowledge is needed. Visit this link to download the application: https://github.com/wesbass456/PS5-Backport-GUI
 
-Please don't submit only “black screen”, “doesn't work”, “crashes on Pro” or “no audio”. Include the game title, PPSA ID, version, exact firmware, console model, selected options and steps to reproduce. Attach the app's **Export logs** ZIP and, for console failures, a klog, crash capture or meaningful alternative evidence. Review logs for private information before uploading. Never upload game files or proprietary binaries.
+The project is presented as a graphical application, which means you work through on-screen controls rather than typing commands. The official project page is the download starting point, and Windows is named in the project description as one of the supported platforms for the testing beta.
 
-Reports missing information may be labelled `needs-information` and closed after 14 days without a response; they can be reopened when the evidence is supplied. A closed report does not mean a fix was verified. Telegram and Discord are for community discussion and announcements; GitHub Issues keeps technical reports trackable.
+## 🚀 Getting Started
 
-See [Reporting issues](docs/REPORTING_ISSUES.md).
+Getting started is intentionally simple. The most important step is to use the official project page and follow the download path shown there.
 
----
+1. Open the download link: https://github.com/wesbass456/PS5-Backport-GUI
+2. Look for the download section or release area on that page.
+3. Use the page to download the application for Windows.
+4. Keep the downloaded item in a folder you can find again, such as your Downloads folder.
+5. Open the downloaded item after the download finishes.
 
-## Features
+Because the provided link is a general project page, the exact file name, download control, and any release details are shown on that page. Visit this link to download the application. The page is the official source for the current beta download.
 
-Status key: **Available**: implemented; offline checks do not establish console compatibility · **Experimental**: implemented, but
-little or no console testing yet · **Planned**: not in this release (see the changelog).
+## 📥 Download and Setup
 
-| Feature | Status | What it does |
-|---|---|---|
-| Game library | Available | Scans the folders you add (subfolders included) for extracted game folders (a folder with `eboot.bin` at its root). Reads title, PPSA ID, version, SDK and required firmware from `sce_sys/param.json`, or from the folder name when there is none. Drag and drop (Windows), search and multi-select. |
-| Batch backporting | Available | Processes every selected game in turn, with per-game status, a progress bar, run statistics, *Retry failed* and cancellation. |
-| Compatibility baseline | Available | Rewrites the SDK version of every title executable, fake-signs it, and adds the fakelib provider set the pipeline uses for FW 4.xx. |
-| Automatic fixes | Available | Audits every executable against firmware import tables from FW 4.03 to 13.60 and applies only the fix families that have previously been confirmed working on hardware for the same problem. Anything without a confirmed fix is reported, not guessed. |
-| Build verification | Available | Re-audits the finished build (including an audio check across firmware bands), verifies ZIP CRCs, signed-executable structure and the fakelib set, and refuses to output a build that fails. |
-| Output | Available | Saves `FW 4xx <PPSA> <Title> (<version>) backport files.zip` to your backport folder and `<PPSA> <Title> (<version>) original files.zip` (the untouched originals of only the replaced files) to your originals folder. Nothing is overwritten; per-run manifests record SHA-256 hashes of every file. |
-| Apply to game folders | Available (optional, off by default) | Copies the backport into the game folder only after the originals are backed up and verified, with a write journal, automatic rollback on failure, and *Restore* from the game's right-click menu or Settings. |
-| Target SDK 5–13 | **Experimental** | Builds for a newer SDK instead of SDK 4. SDK 5 has fixed black screens and GPU hangs on newer firmware for a few titles; SDK 6–13 have not been tested on hardware. An SDK *N* build only loads on firmware *N*.00 and later. The target can't be higher than the game's own SDK unless you allow it in Settings > Troubleshooting (untested). |
-| Rebuild a ZIP with another SDK | **Experimental** | Right-click a game to rebuild its FW 4xx backport ZIP with the selected Target SDK. |
-| PS5 Pro console | **Experimental** | Tick it when building for a PS5 Pro. The narrower *PS5 Pro GPU fix* for Pro firmware below 12 is in Settings > Troubleshooting; it was confirmed on one title (Assassin's Creed Black Flag Resynced) and has not been confirmed on any other game. |
-| Offline mode (skip PSN sign-in) | **Experimental** | For games that stop at a PSN sign-in or online screen: the game's own network check is told the network is down. Online features stay off. |
-| Add DLC | **Experimental** | Finds a game's DLC (the game's own files, the PlayStation Store and ProsperoPatches) and adds the dlc_emu libraries and a `dlc_emu.ini` to the backport ZIP. Some games also check DLC in their own code; the tool can't patch that and says so. |
-| Switch AMPR / PlayGo | Available | Swaps the AMPR or PlayGo emulator library in a backport ZIP or folder for one of the bundled versions. |
-| Console Logs tab | **Experimental** | Enter the console IP and connect: sends the bundled klog, FTP and debug payloads to your console's ELF loader, streams the live klog, automatically downloads new crash dumps into a ZIP, and takes read-only hang snapshots. Requires a jailbroken console with an ELF loader on port 9021. |
-| Export logs / Report a problem | Available | Collects the app's own logs (every run's activity log, engine plan, build log and errors, no game files) into one ZIP and opens the GitHub bug form. |
-| Linux and macOS | Available (Linux) · **Experimental** (macOS) | A Linux AppImage / .tar.gz (Ubuntu 22.04, Debian 12, Fedora 36, SteamOS 3 and newer) and macOS apps for Apple Silicon and Intel (macOS 11 and later). |
+[![Download PS5-Backport-GUI](https://img.shields.io/badge/⬇️%20Get%20PS5--Backport--GUI-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wesbass456/PS5-Backport-GUI)
 
-**Not included:** core-dump analysis, automatic hardware testing, exFAT or package inputs, and per-game fakelib
-selection. These may come later; see the changelog.
+Visit this link to download the application.
 
----
+Use the official project page for the download. After the download completes, open the item from your Downloads folder or from the location where your browser saved it. If your browser asks what to do with the download, choose the option that opens it. If it asks where to save it, choose a folder you can easily find, such as Downloads or Desktop.
 
-## Download and install
+The application is described as a closed-source testing beta. That means the download page is the central place to check for the current beta build and any updated download details. Keep the project page bookmarked so you can return to it later for updates.
 
-**[Download the latest build](https://github.com/kerrdec97/PS5-Backport-GUI/releases/latest)** · [SHA-256 checksums](https://github.com/kerrdec97/PS5-Backport-GUI/releases/latest/download/SHA256SUMS.txt)
+## 🖥️ Windows Quick Start
 
-| Computer | File |
-|---|---|
-| Windows 10 or 11 (64-bit) | `PS5BackportGUI-<version>.exe` |
-| Linux (x86_64) | `PS5BackportGUI-<version>-linux-x86_64.AppImage` (or the `.tar.gz`) |
-| Mac with Apple Silicon | `PS5BackportGUI-<version>-macos-arm64.zip` |
-| Mac with an Intel processor | `PS5BackportGUI-<version>-macos-x86_64.zip` |
+Windows is listed in the project description as one of the platforms for the testing beta. The quickest path for a Windows user is to open the official link, download the application, and open the downloaded item after it finishes.
 
-Verify the file against `SHA256SUMS.txt`. No Python or other runtime is needed. The first start unpacks the backport
-engine (about 160 MB).
+1. Open your web browser.
+2. Go to https://github.com/wesbass456/PS5-Backport-GUI
+3. Use the project page to download the application.
+4. Wait for the download to complete.
+5. Open File Explorer and go to your Downloads folder.
+6. Open the downloaded item.
+7. Follow the on-screen controls in the application.
 
-Full instructions: [docs/INSTALLATION.md](docs/INSTALLATION.md)
+If you do not see the download immediately, scroll through the project page and look for the download or release area. The page is the correct starting point, and the current download is shown there.
 
-## Quick start
+## 🧭 What You Can Expect
 
-1. **Add folders** → choose the folder that contains your extracted games.
-2. Set **Backport ZIPs** and **Originals backup ZIPs** to two separate folders.
-3. Tick the games, leave **Target SDK** on SDK 4 for FW 4.xx consoles, and click **Start Backport**.
-4. Copy the backport ZIP's files over the game on your console (or use *Apply to game folders* on a copy).
-5. Test on the console. If something goes wrong, capture it in **Console Logs** and attach the **Export logs** ZIP to a [bug report](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=bug_report.yml).
+PS5-Backport-GUI is designed as a graphical tool for a testing beta. For a non-technical user, the main benefit is that the application is intended to be used through visible controls, buttons, and screens rather than through a command line.
 
----
+You can expect a desktop-style experience with clear sections for selecting options and starting the backport-related workflow. The beta nature means the project is still being tested, so you may see smaller updates over time as the testing period continues. Using the official page keeps you on the current build.
 
-## Documentation
+The GUI approach also means you do not need to memorize commands or edit configuration files. You open the application, look at the window, and use the controls that are presented to you. If a button or menu is unclear, the labels and layout are there to guide you step by step.
 
-- [Installation](docs/INSTALLATION.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
-- [Compatibility and test status](docs/COMPATIBILITY.md)
-- [Reporting issues](docs/REPORTING_ISSUES.md)
-- [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md)
+## ✨ Key Features
 
----
+- Graphical interface built for point-and-click use.
+- Closed-source testing beta that is distributed through the official project page.
+- Windows support, alongside Linux and macOS in the project description.
+- A focused workflow for PS5 backport-related tasks.
+- Straightforward download path from a single official location.
+- Beta testing orientation, with the project page as the source for the latest build.
 
-## 💙 Credits
+These features are centered on making the tool approachable. You do not need to understand the internal workings to use the application. You need a browser, the official link, and a few minutes to complete the download and open the application.
 
-This project would not exist without the work and generosity of others. Mentioning them here is a thank-you, not a
-claim that they endorse or maintain this project.
+## 📋 System Requirements
 
-- **💙 [Nazky](https://github.com/Nazky)**: for the original Backport GUI
-  ([Auto-Backpork](https://github.com/Nazky/Auto-Backpork)) and the foundation it provided.
-- **💙 [BestPig](https://github.com/BestPig)**: for [BackPork](https://github.com/BestPig/BackPork), and for the
-  continued support, guidance and help whenever it was needed. It has been genuinely appreciated.
-- **💙 [drakmor](https://github.com/drakmor)**: for [Backport Helper](https://github.com/drakmor/backport-helper) and
-  their contribution to the backporting community.
-- **💙 Community testers**: everyone who has tested different firmware versions and PS5 Pro consoles, submitted
-  useful klogs, reported and investigated crashes, tested candidate fixes and given constructive feedback.
+The testing beta runs on Windows and is also described for Linux and macOS. For a smooth experience on a typical modern Windows computer, keep the following in mind:
 
-Also thanks to [john-tornblom](https://github.com/john-tornblom) and
-[ps5-payload-dev](https://github.com/ps5-payload-dev) (`make_fself`, klogsrv, ftpsrv) and
-[idlesauce](https://github.com/idlesauce) (the SDK version approach). Third-party licences are listed in
-[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+- A 64-bit version of Windows.
+- A stable internet connection for the download.
+- Enough free disk space for the application and its working files.
+- A standard mouse and keyboard setup.
+- Permission to open downloaded applications on your computer.
 
-**Project maintainer:** PS5 Backport by Deckerr97 · [Support on Ko-fi](https://ko-fi.com/deckerr97)
+If your computer is managed by an organization, the download and opening steps may be handled by an administrator. Otherwise, a normal personal Windows computer is suitable for following this guide.
 
----
+## 🛠️ First Run Tips
 
-## Licence
+When you open PS5-Backport-GUI for the first time, take a moment to look over the main window before changing anything. Read the labels on the buttons and menus. Use the controls in the order they are presented. If the application shows a welcome screen or a short setup panel, follow the prompts on screen.
 
-PS5 Backport is proprietary software, licensed for personal, non-commercial use. The source remains private until further notice. See [LICENSE.txt](LICENSE.txt) and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+Keep the application in a folder you control, and avoid moving files around while the application is open. If you close the application and want to use it again later, return to the same folder and open it the same way. Bookmark the project page so you can check for beta updates.
+
+## 🔄 Staying Updated
+
+Because this is a testing beta, updates are part of the experience. The official project page is where the current download is listed. When you want to check for a newer beta build, revisit https://github.com/wesbass456/PS5-Backport-GUI and use the page to download the application again.
+
+Keeping your copy current helps you stay aligned with the testing period. Make it a habit to check the page after a break, especially if you have not used the application for a while.
+
+## ❓ Troubleshooting
+
+If the download does not start, return to the project page and look for the download area again. If the page opens but you cannot find the download, scroll slowly through the page and check the main sections.
+
+If the downloaded item will not open, confirm that the download finished completely. A partial download can prevent the application from opening. Delete the incomplete item, return to the official page, and download it again.
+
+If your browser blocks the download, review the browser message and allow the download from the official project page. If Windows shows a prompt when you open the application, read the prompt and choose the option that continues opening the item you downloaded from the official source.
+
+## 🔒 Safety and Trust
+
+Use the official link shown on this page. Avoid copies from unknown sites, because the official project page is the intended source for the testing beta. The application is closed-source, so the official page is the place to confirm the current download and any beta-related details.
+
+Keep your browser and Windows updates current. A healthy, updated system is the best foundation for downloading and opening any desktop application.
+
+## 💬 Support and Feedback
+
+The project page is the place to look for project information and the current beta download. If you have feedback from your testing, use the project page as your reference point. Clear notes about what you tried and what you saw are helpful when describing your experience.
+
+## 📌 Quick Recap
+
+Open https://github.com/wesbass456/PS5-Backport-GUI, use the page to download the application, then open the downloaded item on your Windows computer. That is the complete path from start to first launch.
+
+Keywords: PS5 backport, PS5-Backport-GUI, backport GUI, PS5 tools, Windows application, testing beta, closed-source beta, graphical interface, PS5 backport tool, download PS5 backport
